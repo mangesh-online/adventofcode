@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Java
+*.class
+*.jar
+
+# Node.js
+node_modules/
+
+# Go
+*.out
+
+# Common build output
+build/
+dist/
